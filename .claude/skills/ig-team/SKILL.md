@@ -24,7 +24,11 @@ Run these subagents in order with the Agent tool. Pass each one the account, com
 For `plan`, skip writer and editor: run researcher -> strategist -> safety.
 For `all`, run the accounts one after another, never mixing their outputs.
 
-## Output
-Save the final approved content to `ig-team/out/<date>-<account>-<command>.md` and show it to Suri: content first, then the human score and the `Checked:` line.
+## Output: ready to post, no work left for Suri
+For every approved carousel or kit, write `ig-team/ready/<date>-<account>/post.json` in the same shape as the existing examples there (`account`, `handle`, `slides` with types hook | text | quote | code | dashboard | cta, `caption`). Then run:
+
+    node ig-team/render/render.js ig-team/ready/<date>-<account>
+
+This writes `slide-01.png`... (1080x1350) and `caption.txt`. View the slides, fix anything that overflows or looks off, re-render, then commit and push, and send Suri the PNGs and caption with SendUserFile. Reels: save the script as `reel.md` in the same folder.
 Nothing gets posted automatically. Suri posts by hand or with Instagram's own scheduler.
 If the profile's Voice samples section is empty, say once: "Voice is generic until you paste 3-5 samples into ig-team/profiles/<account>.md."

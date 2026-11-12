@@ -1,0 +1,53 @@
+{
+  "account": "brand",
+  "handle": "",
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Could your bank survive 30 bad days?",
+      "sub": "That's the only question the **Liquidity Coverage Ratio** asks. Here it is in 6 slides."
+    },
+    {
+      "type": "text",
+      "kicker": "The question",
+      "title": "If money leaves fast, is there enough cash-like stuff to cover it?",
+      "body": "Not for a year. For the next **30 calendar days** of a stress scenario."
+    },
+    {
+      "type": "code",
+      "kicker": "The formula",
+      "title": "Two numbers, one ratio.",
+      "code": "LCR = HQLA ÷ net cash outflows\n\nHQLA: liquid assets you hold today\nOutflows: 30 days, stressed scenario"
+    },
+    {
+      "type": "text",
+      "kicker": "Top half: HQLA",
+      "title": "High-quality liquid assets.",
+      "body": "Cash, central bank reserves, top-grade government bonds. Things a bank can sell quickly **without a big loss**."
+    },
+    {
+      "type": "text",
+      "kicker": "Bottom half: net outflows",
+      "title": "Money out minus money in, under stress.",
+      "body": "One catch: inflows can only offset **up to 75%** of outflows. So some buffer is always needed."
+    },
+    {
+      "type": "text",
+      "kicker": "The rule",
+      "title": "LCR at least 100%.",
+      "body": "In normal times. In a real stress, banks are **expected to use the buffer**, so the ratio can dip below 100%."
+    },
+    {
+      "type": "text",
+      "kicker": "Why it exists",
+      "title": "Capital wasn't enough in 2007-08.",
+      "body": "Many banks had adequate capital and still ran into trouble because they **ran short of liquidity**."
+    },
+    {
+      "type": "cta",
+      "title": "Next up: NSFR, the LCR's long-term sibling.",
+      "body": "Save this for your next risk interview. Follow so you don't miss part 2."
+    }
+  ],
+  "caption": "Could your bank survive 30 bad days?\n\nThat's really all the Liquidity Coverage Ratio (LCR) asks. You take the bank's high-quality liquid assets (HQLA): cash, central bank reserves, top-grade government bonds. Then you compare them with the cash you'd expect to lose over the next 30 days of a stress scenario.\n\nLCR = HQLA / net cash outflows. Basel expects at least 100% in normal times. Inflows can only offset up to 75% of outflows, so you can't net your way to zero.\n\nHere's the bit I see people miss in interviews. In a real stress, banks are expected to use the buffer. Dropping below 100% then isn't a failure. It's the whole point.\n\nWhy it exists? In 2007-08 plenty of banks had enough capital and still struggled, because they ran short of cash.\n\nPart 2 is the NSFR. Save this one for your next risk interview 📌\n\n#LiquidityRisk #Basel #RiskManagement #BankingCareers #BusinessAnalyst #FinTech\n\nSources:\nBasel Committee, BCBS 238 (LCR standard): https://www.bis.org/publ/bcbs238.htm\nUS final LCR rule (100% of 30-day net outflows): https://www.federalregister.gov/documents/2014/10/10/2014-22520/liquidity-coverage-ratio-liquidity-risk-measurement-standards"
+}

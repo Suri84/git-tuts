@@ -1,0 +1,17 @@
+Could your bank survive 30 bad days?
+
+That's really all the Liquidity Coverage Ratio (LCR) asks. You take the bank's high-quality liquid assets (HQLA): cash, central bank reserves, top-grade government bonds. Then you compare them with the cash you'd expect to lose over the next 30 days of a stress scenario.
+
+LCR = HQLA / net cash outflows. Basel expects at least 100% in normal times. Inflows can only offset up to 75% of outflows, so you can't net your way to zero.
+
+Here's the bit I see people miss in interviews. In a real stress, banks are expected to use the buffer. Dropping below 100% then isn't a failure. It's the whole point.
+
+Why it exists? In 2007-08 plenty of banks had enough capital and still struggled, because they ran short of cash.
+
+Part 2 is the NSFR. Save this one for your next risk interview 📌
+
+#LiquidityRisk #Basel #RiskManagement #BankingCareers #BusinessAnalyst #FinTech
+
+Sources:
+Basel Committee, BCBS 238 (LCR standard): https://www.bis.org/publ/bcbs238.htm
+US final LCR rule (100% of 30-day net outflows): https://www.federalregister.gov/documents/2014/10/10/2014-22520/liquidity-coverage-ratio-liquidity-risk-measurement-standards

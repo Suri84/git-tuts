@@ -19,6 +19,9 @@ researcher ──► strategist ──► writer ──► editor ──► safe
 
 Nothing is posted automatically. You post by hand or with Instagram's own scheduler.
 
+## Ready-to-post folder
+Finished posts land in `ready/<date>-<account>/`: `slide-01.png` to `slide-NN.png` (1080x1350) and `caption.txt`. Upload the slides as a carousel, paste the caption, post. To re-render after editing `post.json`: `node ig-team/render/render.js ig-team/ready/<folder>`.
+
 ## Setup (do this first)
 Open `profiles/gita.md`, `profiles/brand.md` and `profiles/pbi.md` and:
 1. Fill in `Handle/name`.

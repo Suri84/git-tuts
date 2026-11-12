@@ -1,0 +1,11 @@
+Your clinic runs on spreadsheets. Your Monday morning needs 3 numbers 📊
+
+1. No-show rate, by doctor and weekday. It tells you where reminders matter and which slots you can safely double-book.
+2. Revenue per booked hour. Some treatments pay for the chair time. Others just keep you busy.
+3. Days to get paid, by payer. If cash feels tight, look here before anywhere else.
+
+Swipe for the before and after, plus the DAX for no-show rate on slide 7. Everything in the dashboard is demo data.
+
+Still answering "how did last week go?" from six Excel files? DM me "CLINIC" and I'll show you what this looks like on your data.
+
+#PowerBI #Dashboard #DAX #DataVisualization #SmallBusiness #BusinessIntelligence #ExcelToPowerBI

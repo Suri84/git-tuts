@@ -1,0 +1,93 @@
+{
+  "account": "pbi",
+  "handle": "",
+  "slides": [
+    {
+      "type": "hook",
+      "title": "Your clinic runs on spreadsheets.\nYour Monday needs 3 numbers.",
+      "sub": "The dashboard I'd build first for any clinic owner."
+    },
+    {
+      "type": "text",
+      "kicker": "Before",
+      "title": "Six Excel files. Copy-paste every Friday.",
+      "body": "Totals that don't match. And the one question that matters, **\"how did last week go?\"**, takes an hour to answer."
+    },
+    {
+      "type": "text",
+      "kicker": "Number 1",
+      "title": "No-show rate",
+      "body": "By doctor and by weekday. Tells you **where to send reminders** and which slots are safe to double-book."
+    },
+    {
+      "type": "text",
+      "kicker": "Number 2",
+      "title": "Revenue per booked hour",
+      "body": "By service. Shows which treatments **actually pay for the chair time**, and which just keep you busy."
+    },
+    {
+      "type": "text",
+      "kicker": "Number 3",
+      "title": "Days to get paid",
+      "body": "Average days from appointment to payment, by payer. **Cash-flow trouble shows up here first.**"
+    },
+    {
+      "type": "dashboard",
+      "kicker": "After",
+      "title": "One page. Refreshes itself.",
+      "tiles": [
+        {
+          "label": "No-show rate",
+          "value": "7.8%",
+          "delta": "▼ 1.2 pts vs last week"
+        },
+        {
+          "label": "Revenue / booked hr",
+          "value": "$212",
+          "delta": "▲ $9 vs last week"
+        },
+        {
+          "label": "Days to get paid",
+          "value": "18",
+          "delta": "▼ 3 days vs last month"
+        }
+      ],
+      "chartTitle": "No-show rate by weekday",
+      "bars": [
+        {
+          "l": "Mon",
+          "v": 11
+        },
+        {
+          "l": "Tue",
+          "v": 6
+        },
+        {
+          "l": "Wed",
+          "v": 5
+        },
+        {
+          "l": "Thu",
+          "v": 7
+        },
+        {
+          "l": "Fri",
+          "v": 10
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "kicker": "DAX tip",
+      "title": "The no-show measure",
+      "code": "No-show % =\nDIVIDE(\n  CALCULATE(\n    COUNTROWS(Appointments),\n    Appointments[Status] = \"No-show\"\n  ),\n  COUNTROWS(Appointments)\n)",
+      "body": "DIVIDE returns blank instead of an error on days with no bookings."
+    },
+    {
+      "type": "cta",
+      "title": "Want this on your own clinic's data?",
+      "body": "DM me **\"CLINIC\"** and I'll show you what it would look like."
+    }
+  ],
+  "caption": "Your clinic runs on spreadsheets. Your Monday morning needs 3 numbers 📊\n\n1. No-show rate, by doctor and weekday. It tells you where reminders matter and which slots you can safely double-book.\n2. Revenue per booked hour. Some treatments pay for the chair time. Others just keep you busy.\n3. Days to get paid, by payer. If cash feels tight, look here before anywhere else.\n\nSwipe for the before and after, plus the DAX for no-show rate on slide 7. Everything in the dashboard is demo data.\n\nStill answering \"how did last week go?\" from six Excel files? DM me \"CLINIC\" and I'll show you what this looks like on your data.\n\n#PowerBI #Dashboard #DAX #DataVisualization #SmallBusiness #BusinessIntelligence #ExcelToPowerBI"
+}
