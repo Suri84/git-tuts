@@ -1,0 +1,4 @@
+Derived in part from instagram-agent-skill by Jake Schincariol (MIT):
+https://github.com/Jakeschincariol/instagram-agent-skill
+scripts/humanize.py, detect.py and slop.json are copied unchanged from its ig-human skill.
+The original MIT license and copyright notice are in LICENSE.
